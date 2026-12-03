@@ -1,0 +1,26 @@
+
+{
+  "name": "HR Analytics Professional",
+  "dataColors": [
+    "#23466B",
+    "#22A699",
+    "#E7A64B",
+    "#7799BD",
+    "#C96C61",
+    "#7C83A5"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#263445",
+  "tableAccent": "#22A699",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "fontFace": "Aptos",
+          "fontSize": 12,
+          "fontColor": {"solid": {"color": "#142B4A"}}
+        }]
+      }
+    }
+  }
+}
