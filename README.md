@@ -79,6 +79,10 @@ SQL Server was used for database creation, data cleaning, transformation, and an
 
 Power BI was used to develop interactive dashboards and visualize workforce insights using DAX measures, KPI cards, charts, and filters.
 
+## Google Drive Links:
+pdf - https://drive.google.com/file/d/1wtfMPylgpr3UDZeNGhAB6x0yvNmABXCs/view?usp=sharing
+pbix -https://drive.google.com/file/d/1kAFx7PA76CVncbLTdAG3sdmjLoYto8J6/view?usp=sharing
+
 ## Learning Outcomes
 
 - Practical experience in SQL-based data analysis.
